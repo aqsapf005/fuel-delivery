@@ -19,10 +19,20 @@ A MERN application where customers order fuel, drivers deliver it, and an admin 
 React 18 (Vite, React Router, Axios, Context API) | Node.js + Express | MongoDB Atlas + Mongoose | JWT + bcryptjs | Postman | Vercel + Render
 
 ## Screenshots
+## Screenshots
+
+### Login
 ![Login](screenshots/login.png)
+
+### Customer dashboard
 ![Customer](screenshots/customer.png)
+
+### Driver dashboard
 ![Driver](screenshots/driver.png)
+
+### Admin dashboard
 ![Admin](screenshots/admin.png)
+
 ## Project structure
 ```
 /backend   Express API (config, models, controllers, middleware, routes, docs)
