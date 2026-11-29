@@ -2,9 +2,8 @@
 
 AUREX Internship, Full-Stack Engineering, Month 3 industry project.
 A MERN application where customers order fuel, drivers deliver it, and an admin manages the platform.
-
-- **Live frontend:** https://YOUR-APP.vercel.app
-- **Live backend:** https://YOUR-API.onrender.com
+- **Live frontend:** https://fuel-delivery-seven.vercel.app
+- **Live backend:** https://fuel-delivery-production.up.railway.app
 - **Demo admin:** admin@fuel.com / (password set in your seed `.env`)
 
 ## Features
