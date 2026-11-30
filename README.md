@@ -31,6 +31,8 @@ React 18 (Vite, React Router, Axios, Context API) | Node.js + Express | MongoDB 
 
 ### Admin dashboard
 ![Admin](screenshots/admin.png)
+### Postman API tests (27/27 passed)
+![Postman](screenshots/postman.png)
 
 ## Project structure
 ```
